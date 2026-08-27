@@ -1,0 +1,6 @@
+{
+  "name": "Wandor",
+  "description": "Where will you go next? Personalized AI travel itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
