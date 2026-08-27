@@ -133,8 +133,8 @@ export default function Hero() {
       {/* Background video (z-0) */}
       <video
         id="hero-background-video"
-        className="absolute inset-0 w-full h-full object-cover object-center z-0"
-        src="/wandor_travel.mp4"
+        className="absolute inset-0 w-full h-full object-cover"
+        src="/travel-video.mp4"
         autoPlay
         muted
         loop

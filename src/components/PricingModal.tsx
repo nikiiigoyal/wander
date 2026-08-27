@@ -73,7 +73,7 @@ export default function PricingModal({ isOpen, onClose, onSelectPlan }: PricingM
     >
       <div
         id="pricing-container"
-        className="relative w-full max-w-5xl bg-white rounded-[32px] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col border border-gray-100"
+        className="relative w-full max-w-5xl bg-[#f0d7be] rounded-[32px] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col border border-gray-100"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top Header */}
